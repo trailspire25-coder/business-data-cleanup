@@ -1,0 +1,7 @@
+supplier_id,supplier_name,email,phone,city
+S001,Accra Supplies,info@accra.com,0241234567,Accra
+S002,Prime Distributors,sales@prime.com,0551234567,Kumasi
+S003,Global Traders,contact@global.com,0201234567,Tamale
+S004,Accra Supplies,info@accra.com,0241234567,Accra
+S005,West Africa Goods,west@goods.com,invalid,Accra
+S006,Modern Wholesale,modern@wholesale.com,0501234567,Tema

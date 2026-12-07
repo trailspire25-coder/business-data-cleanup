@@ -1,0 +1,13 @@
+customer_id,name,email,phone,city
+101,John Mensah,john@gmail.com,0244123456,Accra
+102, Ama Boateng ,ama@gmail.com, 0201234567 ,Kumasi
+103,Peter Owusu,peter@gmail.com,0244555666,Accra
+104,John Mensah,john@gmail.com,0244123456,Accra
+105,Sarah Osei,sarah@gmail.com,,Tema
+106,Michael Addo,MICHAEL@GMAIL.COM,0551234567,accra
+107,Grace Asante,grace@gmail.com,0209998888,Kumasi
+108,,unknown@gmail.com,0241112222,Accra
+109,Daniel Appiah,daniel@gmail.com,0557776666,
+110, Ama Boateng ,ama@gmail.com, 0201234567 ,Kumasi
+111,Esther Quaye,esther@gmail.com,invalid,Tema
+112,Samuel Tetteh,samuel@gmail.com,0248889999,ACCRA

@@ -1,0 +1,8 @@
+product_id,product_name,category,quantity,unit_price
+P001,Laptop,Electronics,15,4500.00
+P002,Office Chair,Furniture,20,850.00
+P003,Wireless Mouse,Electronics,50,120.00
+P004,Office Desk,Furniture,-5,1500.00
+P005,Printer,Electronics,10,2500.00
+P006,Keyboard,Electronics,abc,180.00
+P007,Monitor,Electronics,12,-900.00

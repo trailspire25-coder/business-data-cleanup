@@ -1,0 +1,7 @@
+employee_id,name,email,phone,department
+E001,John Mensah,john@company.com,0241234567,Human Resources
+E002,Ama Boateng,ama@company.com,0551234567,Finance
+E003,Peter Osei,peter@company.com,0201234567,IT
+E004,Sarah Osei,sarah@company.com,0501234567,Marketing
+E005,David Mensah,john@company.com,0241234567,Human Resources
+E006,Esther Quaye,esther@company.com,invalid,Finance
