@@ -41,20 +41,22 @@ The application also supports recognized alternative column headings, making it 
 ## Project Structure
 
 ```text
-Business_Data_Cleanup/
+business-data-cleanup/
 │
 ├── main.py
 ├── requirements.txt
 ├── README.md
+├── .gitignore
 │
 ├── customers.csv
 ├── employees.csv
 ├── products.csv
 ├── suppliers.csv
-├── alternative_customers.csv
 │
 ├── tests/
-│   └── test_main.py
+│   ├── test_main.py
+│   └── test_data/
+│       └── alternative_customers.csv
 │
 └── output/
     ├── customers/
@@ -68,13 +70,13 @@ Business_Data_Cleanup/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/trailspire25-coder/business-data-cleanup.git
 ```
 
 ### 2. Navigate into the project folder
 
 ```bash
-cd Business_Data_Cleanup
+cd business-data-cleanup
 ```
 
 ### 3. Install dependencies
@@ -151,7 +153,3 @@ It can serve as a starting point for businesses that need to prepare inconsisten
 - Does not perform currency exchange or conversion.
 - Date formats that cannot be interpreted reliably may be rejected for manual review.
 - Validation rules are based on the supported dataset structures and may require configuration for specialized business data.
-
-## License
-
-MIT License
