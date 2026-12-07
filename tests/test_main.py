@@ -379,3 +379,22 @@ def test_report_rejects_zero_records():
         app.generate_report(
             0, [], [], [], {}, 0
         )
+
+
+
+def test_normalize_data_standardizes_name_and_city():
+    records = [
+        {
+            "name": "  JOHN   MENSAH ",
+            "city": " accra "
+        }
+    ]
+
+    configuration = {
+        "text_fields": {"name", "city"}
+    }
+
+    result = app.normalize_data(records, configuration)
+
+    assert result[0]["name"] == "John Mensah"
+    assert result[0]["city"] == "Accra"

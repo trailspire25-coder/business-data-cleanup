@@ -454,6 +454,7 @@ def normalize_numeric(value):
 # 10. NORMALIZE DATA
 # ==================================================
 
+
 def normalize_data(records, configuration):
     normalized_records = []
     text_fields = configuration["text_fields"]
@@ -476,6 +477,9 @@ def normalize_data(records, configuration):
 
             elif field in text_fields:
                 value = re.sub(r"\s+", " ", value)
+
+                if field in {"name", "city"}:
+                    value = value.title()
 
             elif field in DATE_FIELDS and value:
                 value = normalize_date(value)
